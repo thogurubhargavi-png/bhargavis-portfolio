@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All portfolio copy and links live in `src/lib/portfolio-data.ts`; section components only render it. Why: content changes stay in one file.
+- The contact form saves through the `submitContact` server function into `contact_submissions` using the admin client; the table has no public policies. Why: visitors must never read submissions.
+- Brand icons (GitHub, LinkedIn) are inline SVGs in `src/components/portfolio/primitives.tsx`. Why: lucide dropped brand icons.
