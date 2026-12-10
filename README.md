@@ -38,7 +38,7 @@ Built using Lovable AI and its generated web development stack.
 
 ## Live Portfolio
 
-https://bhargavi-in-bloom.lovable.app/
+https://bhargavis-portfolio.lovable.app?utm_source=chatgpt.com
 
 ## Source Code
 
