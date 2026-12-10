@@ -1,26 +1,53 @@
-# Bhargavi Portfolio
+# Thoguru Bhargavi | Personal Portfolio
 
-Implement exactly the screenshot and nothing else
+Welcome to my personal portfolio!
 
-This project was built with [Lovable](https://lovable.dev).
+This website showcases my technical skills, educational background, projects, certifications, and professional interests.
 
-**Live app**: https://bhargavis-portfolio.lovable.app
+## About Me
 
-## Build with Lovable
+I am an aspiring Software Developer interested in Java programming, problem-solving, and Data Analytics. I enjoy learning new technologies and building practical projects.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/c7301518-9c9e-4f80-9e8a-476724229fc0).
+## Technical Skills
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- **Programming:** Java, Python
+- **Database:** SQL, MySQL
+- **Data Analytics:** Excel, Power BI
+- **Tools:** Git, GitHub, VS Code
 
-## Development
+## Projects
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+### 1. Student Career Hub
+A website designed to help students explore technical skills, learning roadmaps, and coding practice resources.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+### 2. Quantum-Inspired Traffic Route Optimization
+A project focused on optimizing transportation routes using quantum-inspired metaheuristic optimization.
+
+## Portfolio Features
+
+- Home and About sections
+- Technical Skills
+- Projects
+- Education
+- Certifications
+- Contact Information
+
+## Technologies
+
+Built using Lovable AI and its generated web development stack.
+
+## Live Portfolio
+
+https://bhargavi-in-bloom.lovable.app/
+
+## Source Code
+
+Available in this GitHub repository.
+
+## Contact
+
+Feel free to connect with me through my portfolio's contact section.
+
+---
+
+**Created by Thoguru Bhargavi**
