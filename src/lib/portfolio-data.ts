@@ -1,3 +1,4 @@
+import blinkitShot from "@/assets/blinkit-sales-dashboard.jpg.asset.json";
 import careerHubShot from "@/assets/student-career-hub.jpg.asset.json";
 
 export const profile = {
@@ -67,6 +68,8 @@ export type Project = {
   image?: string;
   liveUrl?: string;
   githubUrl?: string;
+  // Overrides the default "GitHub" button label.
+  githubLabel?: string;
   comingSoon?: boolean;
 };
 
@@ -92,6 +95,16 @@ export const projects: Project[] = [
       "Traffic-based route optimization",
     ],
     visual: "routes",
+  },
+  {
+    title: "Blinkit Sales Analysis Dashboard",
+    description:
+      "Developed an interactive sales analysis dashboard using Microsoft Power BI to analyze Blinkit's sales performance, outlet performance, item categories, customer ratings, and sales trends.",
+    tags: ["Microsoft Power BI", "Power Query", "DAX", "Data Visualization"],
+    visual: "screenshot",
+    image: blinkitShot.url,
+    githubUrl: "https://github.com/thogurubhargavi-png/Blinkit-Sales-Analysis-PowerBI",
+    githubLabel: "View on GitHub",
   },
   {
     title: "Power BI Data Analytics Project",

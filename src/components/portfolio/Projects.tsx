@@ -126,7 +126,7 @@ function ProjectCard({ project }: { project: Project }) {
             {project.githubUrl ? (
               <Button asChild variant="soft" className="rounded-full">
                 <a href={project.githubUrl} target="_blank" rel="noreferrer">
-                  <GithubIcon /> GitHub
+                  <GithubIcon /> {project.githubLabel ?? "GitHub"}
                 </a>
               </Button>
             ) : null}
