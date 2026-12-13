@@ -106,13 +106,6 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/thogurubhargavi-png/Blinkit-Sales-Analysis-PowerBI",
     githubLabel: "View on GitHub",
   },
-  {
-    title: "Power BI Data Analytics Project",
-    description: "An upcoming data analytics project built with Power BI. Details will be added here once it is ready.",
-    tags: ["Power BI", "Data Analytics"],
-    visual: "analytics",
-    comingSoon: true,
-  },
 ];
 
 export const experience = [
